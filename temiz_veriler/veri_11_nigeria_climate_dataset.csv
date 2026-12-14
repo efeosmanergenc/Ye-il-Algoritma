@@ -1,0 +1,14 @@
+id,year,type,state,location,deaths,affected,displaced,description,category
+1,2012,Flood,Multiple,Nationwide,NA,2000000,2000000,Worst flood in Nigeria history,Event
+2,2022,Flood,Anambra,Okpoko,NA,61033,45135,Major flooding along River Niger,Event
+3,2025,Flood,Multiple,27 States,241,433578,144790,Nationwide flood disaster,Event
+4,2025,Flood,Niger,Mokwa,500,NA,NA,Dam failure + heavy rainfall,Event
+5,2025,Flood,Adamawa,Yola,25,5560,5560,Flash flooding,Event
+6,2025,Heatwave,North,Kebbi/Yola,0,NA,NA,Temperature reached 42C,Event
+7,2025,Drought,North,Multiple,0,NA,NA,Delayed rainfall + crop failure,Event
+8,2025,Impact,Nigeria,Nationwide,241,433578,144790,Flood deaths and displacement,Impact
+9,2025,Impact,Nigeria,Nationwide,NA,NA,52509,Houses damaged,Impact
+10,2025,Impact,Nigeria,Nationwide,NA,NA,74767,Farmland destroyed (hectares),Impact
+11,2025,Indicator,Northern Nigeria,Region,NA,NA,NA,Temperature reached 42C,Indicator
+12,2025,Indicator,Nigeria,Nationwide,NA,NA,NA,High flood frequency,Indicator
+13,2025,Indicator,Nigeria,Nationwide,NA,NA,NA,Increasing drought frequency,Indicator

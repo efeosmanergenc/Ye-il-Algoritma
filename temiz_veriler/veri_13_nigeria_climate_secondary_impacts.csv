@@ -1,0 +1,16 @@
+id,year,category,item,value,unit,description
+1,2025,Livestock Loss,Cattle,12000,animals,Flood and drought killed grazing animals
+2,2025,Livestock Loss,Goats,8500,animals,Displacement and starvation
+3,2025,Livestock Loss,Poultry,25000,animals,Heatwaves and flooding
+4,2025,Crop Damage,Rice,50000,hectares,Flooded farmlands destroyed rice
+5,2025,Crop Damage,Maize,42000,hectares,Drought reduced yield
+6,2025,Crop Damage,Cassava,30000,hectares,Waterlogging damage
+7,2025,Food Loss,Stored Grains,15000,tons,Flood contamination
+8,2025,Health,Snake Bites,3200,cases,Snakes moved into homes due to flooding
+9,2025,Health,Malaria Cases,150000,cases,Increased stagnant water
+10,2025,Health,Cholera Cases,8700,cases,Water contamination
+11,2025,Medical Response,Antivenom Used,2800,doses,Treatment for snake bites
+12,2025,Medical Response,Antimalarial Drugs,120000,doses,Malaria response
+13,2025,Medical Response,Oral Rehydration Salts,95000,packs,Cholera treatment
+14,2025,Environmental Impact,Fish Death,20000,kg,Water pollution and heat
+15,2025,Economic Impact,Food Price Increase,35,percent,Shortage due to crop loss

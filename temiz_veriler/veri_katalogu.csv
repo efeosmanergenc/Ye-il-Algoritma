@@ -1,0 +1,20 @@
+dosya_adi,konu,satir_sayisi,sutun_sayisi,ilk_sutunlar
+veri_10_multihealth_dataset-1.csv,İnsanlara Etkisi,2,16,id | topic | region | severity_level | demographics | geospatial_marker
+veri_11_nigeria_climate_dataset.csv,İnsanlara Etkisi,13,10,id | year | type | state | location | deaths
+veri_12_nigeria_climate_full_dataset.csv,İnsanlara Etkisi,3,43,id | year | event_type | state | location | latitude
+veri_13_nigeria_climate_secondary_impacts.csv,İnsanlara Etkisi,15,7,id | year | category | item | value | unit
+veri_14_rivers_health_data_(3).csv,İnsanlara Etkisi,60,10,year | lga | disease_category | cases | population | hospital_beds_per_10000
+veri_15_tuberculosis-indicators-for-nigeria-47.csv,İnsanlara Etkisi,671,28,index | GHO (CODE) | GHO (DISPLAY) | GHO (URL) | PUBLISHSTATE (CODE) | PUBLISHSTATE (DISPLAY)
+veri_16_urban-health-indicators-for-nigeria-14.csv,İnsanlara Etkisi,1275,43,index | GHO (CODE) | GHO (DISPLAY) | GHO (URL) | DATASOURCE (CODE) | DATASOURCE (DISPLAY)
+veri_17_urban_pluvial_flood_risk_dataset.csv,Sel ve Taşkın,2963,17,segment_id | city_name | admin_ward | latitude | longitude | catchment_id
+veri_18_urban_heat_island_dataset.csv,Kentsel Isı Adası,500,15,City Name | Latitude | Longitude | Elevation (m) | Temperature (°C) | Land Cover
+veri_19_istanbul_weather_data.csv,Kentsel Isı Adası,3896,12,DateTime | Condition | Rain | MaxTemp | MinTemp | SunRise
+veri_1_coastal_resilience_dataset.csv,Deniz Seviyesinin Yükselmesi,1653,11,Grid_ID | Latitude | Longitude | Elevation | Land_Use | Avg_Precipitation
+veri_2_global_sea_level_rise.csv,Deniz Seviyesinin Yükselmesi,143,3,year | date | mmfrom1993-2008average
+veri_3_land_submergence_dataset.csv,Deniz Seviyesinin Yükselmesi,2820,9,Year | Country | Continent | Land area | Coastal length | Temperature
+veri_4_freshwater_withdrawal.csv,Kuraklık ve Su Stresi,5749,9,country | iso_code | year | agri_withdrawal_pct | domestic_withdrawal_pct | indus_withdrawal_pct
+veri_5_water_access.csv,Kuraklık ve Su Stresi,6360,9,country | iso_code | year | basic_water_access_pct | irrigated_land_pct | rural_basic_water_pct
+veri_6_water_resources.csv,Kuraklık ve Su Stresi,9135,8,country | iso_code | year | freshwater_per_capita_m3 | gdp_per_capita_usd | population
+veri_7_water_stress_panel.csv,Kuraklık ve Su Stresi,5749,25,country | iso_code | year | agri_withdrawal_pct | domestic_withdrawal_pct | indus_withdrawal_pct
+veri_8_marmara_thmopen_hava_kalitesi_2024_(1).csv,Kentsel Isı Adası,367,9,Bölge | Şehir | İstasyon | Tarih | PM10 (µg/m³) | SO2 (µg/m³)
+veri_9_metadata-world-bank-climate-change-indicators-for-nigeria.csv,İnsanlara Etkisi,28,3,Field | Label | Value

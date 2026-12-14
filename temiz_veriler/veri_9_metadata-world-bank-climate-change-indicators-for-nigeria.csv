@@ -1,0 +1,29 @@
+Field,Label,Value
+id,Dataset ID,dcac8e92-ff75-4b2a-bc8f-981b16eed964
+title,Title of Dataset,Nigeria - Climate Change
+name,Dataset URL,world-bank-climate-change-indicators-for-nigeria
+notes,Description,"Contains data from the World Bank's <a href=""http://data.worldbank.org/"">data portal</a>. There is also a <a href=""https://data.humdata.org/dataset/world-bank-combined-indicators-for-nigeria"">consolidated country dataset</a> on HDX.  Climate change is expected to hit developing countries the hardest. Its effects—higher temperatures, changes in precipitation patterns, rising sea levels, and more frequent weather-related disasters—pose risks for agriculture, food, and water supplies. At stake are recent gains in the fight against poverty, hunger and disease, and the lives and livelihoods of billions of people in developing countries. Addressing climate change requires unprecedented global cooperation across borders. The World Bank Group is helping support developing countries and contributing to a global solution, while tailoring our approach to the differing needs of developing country partners.  Data here cover climate systems, exposure to climate impacts, resilience, greenhouse gas emissions, and energy use.  Other indicators relevant to climate change are found under other data pages, particularly Environment, Agriculture &amp; Rural Development, Energy &amp; Mining, Health, Infrastructure, Poverty, and Urban Development."
+dataset_source,Source,World Bank
+organization,Contributor,World Bank Group
+dataset_date,Reference Period,[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]
+last_modified,Updated,2026-03-02T05:01:05.040722
+data_update_frequency,Expected Update Frequency,Every month
+groups,Location,Nigeria
+license_title,License,Creative Commons Attribution International (CC BY)
+methodology,Methodology,Registry
+methodology_other,Define Methodology,Eksik
+caveats,Caveats/Comments,Eksik
+tags,Tags,"climate-weather, indicators"
+resource_1_created,Created,2019-11-19T20:14:43.159368
+resource_1_description,Description,"csv containing Climate Change indicators  Indicators: Access to electricity, Agricultural irrigated land, Agricultural land, Agriculture, Annual freshwater withdrawals, Arable land, Average precipitation in depth, CPIA public sector management and institutions cluster average, Cereal yield, Community health workers, Disaster risk reduction progress score, Droughts, Electric power consumption, Electricity production from coal sources, Electricity production from hydroelectric sources, Electricity production from natural gas sources, Electricity production from nuclear sources, Electricity production from oil sources, Electricity production from renewable sources, Energy use, Foreign direct investment, Forest area, Land area where elevation is below 5 meters, Marine protected areas, Mortality rate, Population, Population growth, Population in urban agglomerations of more than 1 million, Population living in areas where elevation is below 5 meters, Poverty headcount ratio at $3.00 a day, Prevalence of underweight, Primary completion rate, Renewable electricity output, Renewable energy consumption, Roads, Rural land area where elevation is below 5 meters, Rural population living in areas where elevation is below 5 meters, School enrollment, Terrestrial and marine protected areas, Terrestrial protected areas, Urban land area where elevation is below 5 meters, Urban population, Urban population growth, Urban population living in areas where elevation is below 5 meters"
+resource_1_format,File Format,CSV
+resource_1_download_url,Download URL,https://data.humdata.org/dataset/dcac8e92-ff75-4b2a-bc8f-981b16eed964/resource/90bc9d40-064b-431f-b500-b255c84f0253/download/climate-change_nga.csv
+resource_1_id,Resource ID,90bc9d40-064b-431f-b500-b255c84f0253
+resource_1_last_modified,Updated,2026-03-02T05:01:05.040722
+resource_1_metadata_modified,Metadata Updated,2026-03-02T05:02:42.237746
+resource_1_microdata,Microdata,False
+resource_1_dataset_id,Dataset ID,dcac8e92-ff75-4b2a-bc8f-981b16eed964
+resource_1_resource_type,Resource Type,file.upload
+resource_1_name,Resource Name,Climate Change Indicators for Nigeria
+resource_1_mimetype,MIME Type,Eksik
+resource_1_size,Size,143.5K
