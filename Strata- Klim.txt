@@ -1,0 +1,41 @@
+Tema: İKLİME DAYANIKLI ŞEHİR___
+Proje Adı: Strata- Klim
+
+İklime Dayanıklı Şehir Nedir?
+—  İklim dostu dirençli şehirler, iklim değişikliğinin getirdiği kuraklık, aşırı yağış, taşkın ve sıcak hava dalgaları gibi krizlere karşı kendini koruyabilen, karbon ayak izini en aza indiren ve olası afetlerden sonra hızla toparlanabilen modern yerleşim alanlarıdır
+
+SORUNLAR(Problem);
+— Kentsel Isı Adası Etkisi;
+Şehirlerin betonlaşma, asfalt ve insan popülasyonu vb. durumlar nedeniyle çevresindeki doğal alanlara kıyasla daha yüksek sıcaklıklara sahip olmasıdır. 
+— Sel ve Taşkın ;
+Asfalt ve betonlaşma yüzünden yağmur sonrasında bu yağmur sularının emilememesi, buna bağlı olarak sel ve su taşkınlarının oluşması.
+— Kuraklık ve Su stresleri ;
+Şehirleşme, artan nüfus, iklim değişikliği, azalan yağışlar ve artan su talebi kentlerin kuraklaşmasını ve buna bağlı su streslerinin oluşmasıdır.
+— Deniz seviyesinin Yükselmesi ;
+İklim değişikliği ve küresel ısınmanın etkisiyle buzulların erimesiyle deniz seviyesi her geçen gün yükselmesidir.
+— Toplumsal Dayanıklılık ve Sosyal Adalet ;
+İklim krizi herkesi eşit etkilemez bu yüzden çözümlerinde, insanı odak noktasına alınmalıdır.
+— Veri Odaklı Yönetim ve Dijital İkizler ;
+Gelecek Simülasyonunun yapılaması, haritalandırılması ve bu yüzden gelecek ile ilgili projelerin hayata geçirilememesi.
+
+KONU BAŞLIKLARIYLA İLGİLİ BİLGİLER;
+a) Kentsel Isı Adası;
+Şehirlerin betonlaşma, asfalt ve insan popülasyonu vb. durumlar nedeniyle çevresindeki doğal alanlara kıyasla daha yüksek sıcaklıklara sahip olmasıdır. Bu bölgelerde sıcaklık farkları 5 derece ve üzerine kadar çıkabilir. Özellikle yoğun yapılaşmaya bağlı olarak, kentsel morfolojinin değişmesi, yeşil alanların azalarak geçirimsiz yüzeylerin artması kentsel ısı adası oluşumunu artırmaktadır. Kentsel yaşam, ekosistem, insan yaşamı başta olmak üzere birçok alanı etkileyen bu süreçte, uyum ve dayanıklılık için etkili planlama stratejileri üretilmesi önemli bir gereklilik olarak karşımıza çıkmaktadır. Bu süreçte kentsel form optimizasyonlarının değerlendirilmesi de önem taşımaktadır. Bu bağlamda çalışma, kentsel ısı adası etkileri, kentsel ısı adası oluşumunda kentsel form ve peyzaj ilişkisine odaklanarak, yeşil altyapı, mimari tasarım ve albedo parametreleri kapsamında planlama stratejilerini ele alan çalışmaların sistematik bir incelemesini sunmaktadır. 
+[Vikipedia ve Dergipark' tan yararlanılmıştır.]
+b) Sel ve Taşkın;
+Asfalt ve betonlaşma yüzünden yağmur sonrasında bu yağmur sularının emilememesi, buna bağlı olarak sel ve su taşkınlarının oluşmasıdır. Sel afetinde ciddi mal kayıpları ve can kayıpları olmaktadır. Özellikle yoğun yapılaşma(Asfalt ve beton) olan bölgelerde bu durum daha fazladır.
+c) Kuraklık ve Su Stresleri;
+Şehirleşme, artan nüfus, iklim değişikliği, azalan yağışlar ve artan su talebi kentlerin kuraklaşmasını ve buna bağlı su streslerinin oluşmasıdır. Kuraklık, su kaynaklarının azalmasına, tarımsal üretimin düşmesine, gıda güvenliği sorunlarına ve enerji talebinin artmasına yol açabilir. Su stresine karşı şehirler, hem suyun verimli kullanılması hem de depolama, yeniden kullanma ve tasarruf mekanizmaları geliştirmelidir.
+[ studio-linea ve staint-gobin' den yararlanılmıştır.]
+d) Deniz Seviyesinin Yükselmesi;
+İklim değişikliği ve küresel ısınmanın etkisiyle buzulların erimesiyle deniz seviyesi her geçen gün yükselmesidir. Elde edilen verilere göre 1900-2016 yılları arasında deniz seviyesi 16–21 cm arttı. 1993'ten 2017'ye 7,5 cm'lik hızlanan bir artış olduğunu ortaya koymaktadır. 20. yüzyılda yaklaşık 30 cm bir eğilim vardır. Bu ivme çoğunlukla deniz suyunun termal genişlemesini, karadaki buz tabakalarının ve buzulların erimesini sağlayan insan kaynaklı küresel ısınmadan kaynaklanmaktadır. 1993-2018 yılları arasında okyanusların termal genişlemesi deniz seviyesinin yükselmesine% 42 katkıda bulundu; ılıman buzulların erimesi,% 21; Grönland,% 15; ve Antarktika,% 8 katkı payı vardır. İklim bilimcileri bu oranın 21. yüzyılda daha da hızlanmasını bekliyorlar.
+[Vikipedia' dan yararlanılmıştır.]
+e) Toplumsal Dayanıklılık ve Sosyal Adalet;
+İklim değişikliği, belirsiz, uzun vadeli ancak gerçek riskler ile toplumun en kırılgan kesimlerini ekonomik, sosyal  ve çevresel olarak etkilemektedir. Böylece, toplumların refah ve huzurunu bozan birçok sosyal sorunla karşı  karşıya kalması beklenmektedir. Bu anlamda iklim değişikliği ile mücadele ederken, sosyal adaleti tesis eden  politikaların üretilmesine ihtiyaç duyulmaktadır. İklim değişikliği ile mücadele, mevcut literatürde farklı  yaklaşımlarla karakterize edilmektedir. Özellikle dayanıklılık yaklaşımı, gündemde önemli bir yer tutarak,  mücadelenin ilkesini oluşturmaya aday gösterilmektedir.
+[Dergipark' tan yararlanılmıştır.]
+f) Veri Odaklı Yönetim ve Dijital İkizler;
+Gelecekte yürütülecek olan haritalandırma, projelerin hayata geçirilmesi, gelecekte içinde bulunduğumuz durumun tespit edilmesi vb. sağlayan simülasyonlardır.
+
+FİKRİMİZ VE BU SORUNLARA ÇÖZÜMÜMÜZ;
+
+İklim krizinde kentlerde yarattığı kentsel ısı adası, sel ve taşkınlar, kuraklık/su stresi ve deniz seviyesinin yüselmesi birbirinden kopuk değil aksine birbirini sistematik olarak tetikleyen risklerdir. Üstelik bunlar her bireyi veya bölgeyi eşit olarak etkilemiyor. Ayrıca mevcut planlama sistemlerinin çoğu ise riskleri gelecek senaryolar üzerinden simüle etmekte ve hassas grupların dahil edilmesinde ciddi eksiklikler barıdırmaktadır. Geliştirdiğimiz proje ile kentsel iklim değişikliklerini çok katmanlı olarak haritalayan, raporlayan; veri odaklı yönetim ve dijital ikiz simülasyonu ile gelecek ile ilgili üretilen projelerin hayata geçirilmesine katkıda bulunan karar destek arayüzüdür.
